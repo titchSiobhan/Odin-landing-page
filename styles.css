@@ -1,0 +1,168 @@
+* {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+.hero, footer, nav {
+    background-color: #1f2937;
+}
+
+.hero h1 {
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero p, .links {
+    color: #e5e7eb;
+    font-size: 18px;
+
+}
+
+nav {
+    display: flex;
+    padding: 5px 200px;
+}
+.header-logo {
+    color: #f9faf8;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    margin-left: auto;
+}
+
+li {
+    list-style: none;
+    
+}
+
+a {
+    text-decoration: none;
+    color: #f9faf8;
+    font-size: 18px;
+}
+
+.btn {
+    background-color: #3882f6;
+    border: solid 1px #3882f6;
+    border-radius: 2px;
+    padding: 2px 20px;
+    margin: 10px 0;
+    color: #f9faf8;
+    font-weight: 700;
+}
+
+.cards h2 {
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 900;
+    display: flex;
+    justify-self: center;
+    padding: 20px;
+}
+
+.card {
+    border: solid 3px #3882f6;
+    padding: 70px;
+    border-radius: 20px;
+}
+
+.card-all{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 0 190px;
+}
+
+.card-container {
+    padding: 10px 20px;
+    color: #5f6b7c;
+}
+
+.quote {
+    background-color: #e5e7eb;
+    color: #5f6b7c;
+    
+    display: flex;
+    justify-content: center;
+}
+
+.quote-containter {
+    padding: 50px 200px;
+}
+
+.real-quote  {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.thor {
+    justify-content: end;
+    text-align: end;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+
+.cta {
+    color: #f9faf8;
+}
+
+.cta-container {
+    background-color: #3882f6;
+    padding: 50px 150px;
+    margin: 50px 150px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 20px;
+    gap: 50px;
+}
+
+.cta-text {
+    flex-direction: column;
+    
+}
+
+.btn-cta {
+    border: solid 1px #f9faf8;
+    border-radius: 2px;
+    color: #f9faf8;
+    justify-self: end;
+}
+
+/* hero layout*/
+.hero {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.left {
+    padding: 100px 75px 100px 150px;
+}
+
+
+img {
+    width: 300px;
+    height: auto;
+    padding: 100px 150px 100px 75px;
+}
+
+footer {
+    color: #f9faf8;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
